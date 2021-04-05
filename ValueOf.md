@@ -1,6 +1,12 @@
 # ValueOf
 
-Este pacote tem como objetivo padronizar a criação de ValueObjects respeitando seus princípios de se imutável, impedir instâncias inválidas e prover uma forma de igualdade através de valores.
+Este pacote tem como objetivo padronizar a criação de ValueObjects respeitando seus princípios de ser imutável, impedir instâncias inválidas e prover uma forma de igualdade através de valores.
+
+## Classe ValueOf
+Enquanto a classe _ValueOfBase_ serve como molde, a classe [ValueOf](https://github.com/ThiagoAcam/ValueOf/blob/main/src/ValueOf/ValueOf.cs) é a que deve ser usada para criar seus ValueObjects pois é a especialização. Neste momento ela apenas tem um construtor que evoca o construtor de _ValueOfBase_, mas futuramente poderemos trazer outras especializações para esta classe.
+
+### Exemplos
+Para ver como criar alguns ValueObjects usando este projeto [clique aqui](https://github.com/ThiagoAcam/ValueOf/tree/main/sample/ValueOf.Demo/ValueObjects).
 
 ## Classe ValueOfBase
 Esta [classe](https://github.com/ThiagoAcam/ValueOf/blob/main/src/ValueOf/ValueOfBase.cs) provê a parte principal, ela foi construída para fornecer o molde e as formas de implementar os princípios supracitados. Ela é considerada _base_ pois caso você queria, você pode construir um ValueOf com suas próprias especificações, como por exemplo a versão [ValueOf.FluentValidation](https://github.com/ThiagoAcam/ValueOf/wiki/ValueOf.FluentValidation) que herda da _ValueOfBase_ para ter as mesmas características, mas implementa uma forma de validar os ValueObjects através do Fluent Validation.
@@ -29,9 +35,3 @@ Temos apenas 1 construtor nessa classe, e ele sempre deverá ser evocado palas c
 **public static bool operator !=(ValueOfBase<TValue, TThis> a, ValueOfBase<TValue, TThis> b)** - Aqui estamos sobrescrevendo o operador de diferença para ele ser uma negação da igualdade;<br/>
 **public static implicit operator TValue(ValueOfBase<TValue, TThis> a)** - Aqui estamos criando um conversor para o tipo _TValue_, por exemplo, caso criemos uma classe _Temperatura_ que faz herença de _ValueOf<double, Temperatura>_, ao fazer o parse para _double_ chamando _double.Parse(temperatura)_ obteremos o valor _double_ do getter _Value_.<br/>
 **public override string ToString()** - Provemos um _ToString_ padrão que evoca o _ToString_ do _TValue_.
-
-## Classe ValueOf
-Enquanto a classe _ValueOfBase_ serve como molde, a classe [ValueOf](https://github.com/ThiagoAcam/ValueOf/blob/main/src/ValueOf/ValueOf.cs) é a que deve ser usada para criar seus ValueObjects pois é a especialização. Neste momento ela apenas tem um construtor que evoca o construtor de _ValueOfBase_, mas futuramente poderemos trazer outras especializações para esta classe.
-
-### Exemplos
-Para ver como criar alguns ValueObjects usando este projeto [clique aqui](https://github.com/ThiagoAcam/ValueOf/tree/main/sample/ValueOf.Demo/ValueObjects) para acessar os exemplos da demo.
