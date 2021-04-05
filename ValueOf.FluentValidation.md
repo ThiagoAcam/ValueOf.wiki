@@ -12,6 +12,9 @@ Esta classe serve para fazer a validação com Fluent Validation e **disponibili
 ### Métodos
 **protected override sealed bool Validate()** - Este método foi sobrescrito com _sealed_ pois ele não deve ser implementado por quem herda desta classe, uma vez que a validação será feita através do _TValidator_ informado. 
 
+### Exemplos
+Para ver como criar alguns ValueObjects usando este projeto [clique aqui](https://github.com/ThiagoAcam/ValueOf/tree/main/sample/ValueOf.Demo/ValueObjectsWithFluentValidation).
+
 ## Classe ValueOfWithFluentValidation.WithExceptions
 Esta classe serve para fazer a validação com Fluent Validation e caso a validação falhe **é lançada uma exceção**.<br/><br/>
 
@@ -19,3 +22,6 @@ Esta classe serve para fazer a validação com Fluent Validation e caso a valida
 
 ### Métodos
 **protected override sealed bool Validate()** - Este método foi sobrescrito com _sealed_ pois ele não deve ser implementado por quem herda desta classe, uma vez que a validação será feita através do _TValidator_ informado. 
+
+### Exemplos
+Para ver como criar alguns ValueObjects usando este projeto [clique aqui](https://github.com/ThiagoAcam/ValueOf/tree/main/sample/ValueOf.Demo/ValueObjectsWithFluentValidationWithExceptions).
