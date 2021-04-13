@@ -17,7 +17,6 @@ Esta classe serve para fazer a validação com Flunt e **disponibilizar os resul
 **protected abstract void AddNotification(T)** - Este método deve ser chamado apenas dentro do método _Validations()_ para adicionar as notificações para o Flunt.<br/>
 
 ### Exemplos
-Para ver como criar alguns ValueObjects usando este projeto [clique aqui]
-(https://github.com/ThiagoAcam/ValueOf/tree/main/sample/ValueOf.Demo/ValueObjectsWithFlunt).<br/><br/>
+Para ver como criar alguns ValueObjects usando este projeto [clique aqui](https://github.com/ThiagoAcam/ValueOf/tree/main/sample/ValueOf.Demo/ValueObjectsWithFlunt).<br/>
 
 Para ver como criar alguns ValueObjects usando este projeto e validações usando Contracs [clique aqui](https://github.com/ThiagoAcam/ValueOf/tree/main/sample/ValueOf.Demo/ValueObjectsWithFluntContract).
