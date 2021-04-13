@@ -2,7 +2,7 @@
 Este pacote usa como base o [ValueOf](https://github.com/ThiagoAcam/ValueOf/wiki/ValueOf), e especializa a forma de validar os ValueObjecs usando [Flunt](https://github.com/andrebaltieri/Flunt). Nas implementações que você verá abaixo as classes recebem os tipos genéricos _TThis_ e _TValue_, para entender para que servem, por gentileza, acesse a Wiki do [ValueOf](https://github.com/ThiagoAcam/ValueOf/wiki/ValueOf) onde já está explicada essa parte. Como este projeto é apenas uma especialização, acredito que seja importante ler o projeto que é usado como base.
 
 ## Classe ValueOfWithFlunt
-Esta classe serve para fazer a validação com Flunt e **disponibilizar os resultados dessa validação** para quem herda dela.<br/><br/>
+Esta classe serve para fazer a validação com Flunt e **disponibilizar os resultados dessa validação** para quem herda dela.
 
 ### Propriedades
 **Notifications** - Essa propriedade guarda as notificações do Flunt.<br/>
